@@ -1,3 +1,5 @@
+#include <Geode/Geode.hpp>
+
 #ifdef GEODE_IS_DESKTOP
 
 #include "utils.hpp"
@@ -239,9 +241,9 @@ class $modify(PlayLayer) {
 		PlayLayer::startGame();
 	}
 
-	bool init(GJGameLevel* level, bool dontCreateObjects) {
+	bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
 		WindowsZoomManager::get()->onResume();
-		return PlayLayer::init(level, dontCreateObjects);
+		return PlayLayer::init(level, useReplay, dontCreateObjects);
 	}
 };
 

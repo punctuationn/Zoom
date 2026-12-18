@@ -1,5 +1,7 @@
 #pragma once
 
+#include <Geode/Geode.hpp>
+
 class SettingsManager {
 public:
 	static SettingsManager* get();
